@@ -1,0 +1,7 @@
+Source,Strategy,Chunks,Min chars,Mean chars,Max chars,Mean tokens,Max tokens
+PDF,Fixed,18,122,479,500,106,125
+PDF,Recursive,19,231,428,498,94,113
+PDF,Token,4,1642,2108,2368,463,500
+Podcast,Fixed,37,266,494,500,106,124
+Podcast,Recursive,38,65,450,500,96,115
+Podcast,Token,8,1489,2264,2503,479,500
