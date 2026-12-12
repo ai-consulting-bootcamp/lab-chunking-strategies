@@ -1,0 +1,10 @@
+.env
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Large or course-provided files kept out of the repo
+Resources/
+data/podcast_small.m4a
+data/embeddings_*.json

@@ -1,0 +1,13 @@
+method,source,chunks,avg_chars,min_chars,max_chars,avg_tokens,cuts_checked,not_found,mid_word_%,mid_sentence_%,mid_block_%,mid_slide_%
+fixed-size,podcast,17,965,417,1000,205,16,0,44,100,,
+token,podcast,18,912,326,1034,193,17,0,0,94,,
+recursive,podcast,18,911,296,993,193,17,0,0,0,,
+"recursive, in tokens",podcast,20,820,593,960,174,19,0,0,0,,
+fixed-size,pdf,8,959,671,1000,192,7,0,86,100,100.0,100.0
+token,pdf,8,959,667,1052,191,7,0,0,100,100.0,100.0
+recursive,pdf,9,851,139,990,169,8,0,0,62,0.0,88.0
+"recursive, in tokens",pdf,8,957,817,1059,190,7,0,0,29,0.0,100.0
+"recursive, slide-first",pdf,11,696,401,973,139,10,0,0,20,0.0,0.0
+"recursive slide-first, in tokens",pdf,11,696,401,973,139,10,0,0,20,0.0,0.0
+semantic,podcast,51,321,6,1285,68,50,0,0,0,,
+semantic,pdf,25,301,5,1949,58,24,0,0,46,4.0,88.0

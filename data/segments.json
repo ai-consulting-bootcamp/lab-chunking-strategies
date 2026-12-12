@@ -1,0 +1,1842 @@
+[
+  {
+    "start": 0.0,
+    "end": 6.71999979019165,
+    "text": " So, imagine for a second you're driving across, I don't know, a massive suspension bridge."
+  },
+  {
+    "start": 6.71999979019165,
+    "end": 10.680000305175781,
+    "text": " You don't pull over halfway across, get out and demand to see the blueprints, right?"
+  },
+  {
+    "start": 10.680000305175781,
+    "end": 12.720000267028809,
+    "text": " You don't interview the welding crew."
+  },
+  {
+    "start": 12.720000267028809,
+    "end": 14.4399995803833,
+    "text": " No, you just, you trust it."
+  },
+  {
+    "start": 14.4399995803833,
+    "end": 15.4399995803833,
+    "text": " You just drive."
+  },
+  {
+    "start": 15.4399995803833,
+    "end": 16.440000534057617,
+    "text": " You trust the bridge."
+  },
+  {
+    "start": 16.440000534057617,
+    "end": 20.600000381469727,
+    "text": " You trust the engineering standards, the inspections, the laws that say this thing won't fail."
+  },
+  {
+    "start": 20.600000381469727,
+    "end": 21.600000381469727,
+    "text": " Right."
+  },
+  {
+    "start": 21.600000381469727,
+    "end": 22.600000381469727,
+    "text": " It's trust in the infrastructure."
+  },
+  {
+    "start": 22.600000381469727,
+    "end": 23.600000381469727,
+    "text": " It's invisible, but it's there."
+  },
+  {
+    "start": 23.600000381469727,
+    "end": 24.600000381469727,
+    "text": " Exactly."
+  },
+  {
+    "start": 24.600000381469727,
+    "end": 25.8799991607666,
+    "text": " But now let's switch gears."
+  },
+  {
+    "start": 25.8799991607666,
+    "end": 32.0,
+    "text": " Think about the algorithm that just denied your mortgage application or the AI system"
+  },
+  {
+    "start": 32.0,
+    "end": 34.040000915527344,
+    "text": " scanning your face at the airport."
+  },
+  {
+    "start": 34.040000915527344,
+    "end": 35.599998474121094,
+    "text": " Do you have that same trust?"
+  },
+  {
+    "start": 35.599998474121094,
+    "end": 38.47999954223633,
+    "text": " And I mean, honestly, should you?"
+  },
+  {
+    "start": 38.47999954223633,
+    "end": 41.47999954223633,
+    "text": " That is the defining question of our decade, I think."
+  },
+  {
+    "start": 41.47999954223633,
+    "end": 45.720001220703125,
+    "text": " We've moved past the wow phase of AI and straight into the wait a minute phase."
+  },
+  {
+    "start": 45.720001220703125,
+    "end": 48.439998626708984,
+    "text": " Today we are digging into the blueprint for that trust."
+  },
+  {
+    "start": 48.439998626708984,
+    "end": 53.959999084472656,
+    "text": " We're unpacking a document that is arguably the Magna Carta for ethical computing, the"
+  },
+  {
+    "start": 53.959999084472656,
+    "end": 56.279998779296875,
+    "text": " ethics guidelines for trustworthy AI."
+  },
+  {
+    "start": 56.279998779296875,
+    "end": 57.58000183105469,
+    "text": " This is a heavy hitter."
+  },
+  {
+    "start": 57.58000183105469,
+    "end": 62.599998474121094,
+    "text": " It was produced by the high level expert group on AI or the AI HLA."
+  },
+  {
+    "start": 62.599998474121094,
+    "end": 66.63999938964844,
+    "text": " This is an independent group set up by the European Commission, a mix of academics, industry"
+  },
+  {
+    "start": 66.63999938964844,
+    "end": 71.16000366210938,
+    "text": " leaders and civil society, a really broad group."
+  },
+  {
+    "start": 71.16000366210938,
+    "end": 77.13999938964844,
+    "text": " And just to frame this for everyone listening, this document, it went public in April 2019."
+  },
+  {
+    "start": 77.13999938964844,
+    "end": 79.83999633789062,
+    "text": " In tech years, that's practically the Stone Age."
+  },
+  {
+    "start": 79.83999633789062,
+    "end": 82.72000122070312,
+    "text": " We didn't have the generative AI explosion we have today."
+  },
+  {
+    "start": 82.72000122070312,
+    "end": 85.81999969482422,
+    "text": " So why are we blowing the dust off this specific report?"
+  },
+  {
+    "start": 85.81999969482422,
+    "end": 87.16000366210938,
+    "text": " Because it's not dusty."
+  },
+  {
+    "start": 87.16000366210938,
+    "end": 88.68000030517578,
+    "text": " It's the foundation."
+  },
+  {
+    "start": 88.68000030517578,
+    "end": 93.4000015258789,
+    "text": " Everything we see now, like the EU AI Act, it all stands on the shoulders of this framework."
+  },
+  {
+    "start": 93.4000015258789,
+    "end": 98.31999969482422,
+    "text": " It was the moment the conversation shifted from, you know, how do we make AI powerful"
+  },
+  {
+    "start": 98.31999969482422,
+    "end": 100.66000366210938,
+    "text": " to how do we make AI worthy of trust?"
+  },
+  {
+    "start": 100.66000366210938,
+    "end": 104.4800033569336,
+    "text": " And our mission for this deep dive is to figure out how to operationalize that."
+  },
+  {
+    "start": 104.4800033569336,
+    "end": 106.5999984741211,
+    "text": " We aren't just talking philosophy here."
+  },
+  {
+    "start": 106.5999984741211,
+    "end": 111.80000305175781,
+    "text": " We're looking at how you take an abstract concept like fairness and turn it into, I"
+  },
+  {
+    "start": 111.87999725341797,
+    "end": 112.87999725341797,
+    "text": " don't know, Python code."
+  },
+  {
+    "start": 112.87999725341797,
+    "end": 117.68000030517578,
+    "text": " You've got three pillars, four principles and seven concrete requirements to get through."
+  },
+  {
+    "start": 117.68000030517578,
+    "end": 121.44000244140625,
+    "text": " And a checklist that every developer should probably have tattooed on their arm."
+  },
+  {
+    "start": 121.44000244140625,
+    "end": 123.4000015258789,
+    "text": " OK, let's start with the big picture."
+  },
+  {
+    "start": 123.4000015258789,
+    "end": 128.27999877929688,
+    "text": " The source material defines trustworthy AI as having three components."
+  },
+  {
+    "start": 128.27999877929688,
+    "end": 129.27999877929688,
+    "text": " Right."
+  },
+  {
+    "start": 129.27999877929688,
+    "end": 132.32000732421875,
+    "text": " And they have to exist through the entire lifecycle of the system."
+  },
+  {
+    "start": 132.32000732421875,
+    "end": 133.32000732421875,
+    "text": " Not just at launch."
+  },
+  {
+    "start": 133.32000732421875,
+    "end": 134.63999938964844,
+    "text": " Not just at launch."
+  },
+  {
+    "start": 134.63999938964844,
+    "end": 136.8800048828125,
+    "text": " From design to retirement."
+  },
+  {
+    "start": 136.8800048828125,
+    "end": 139.1999969482422,
+    "text": " Think of it like a three legged stool."
+  },
+  {
+    "start": 139.1999969482422,
+    "end": 141.55999755859375,
+    "text": " The first leg is lawful."
+  },
+  {
+    "start": 141.55999755859375,
+    "end": 144.32000732421875,
+    "text": " And AI has to comply with all the regulations."
+  },
+  {
+    "start": 144.32000732421875,
+    "end": 146.24000549316406,
+    "text": " Which feels like a pretty low bar."
+  },
+  {
+    "start": 146.24000549316406,
+    "end": 147.24000549316406,
+    "text": " Don't break the law."
+  },
+  {
+    "start": 147.24000549316406,
+    "end": 149.67999267578125,
+    "text": " I mean, that should be step one for anything, right?"
+  },
+  {
+    "start": 149.67999267578125,
+    "end": 151.27999877929688,
+    "text": " You'd think so."
+  },
+  {
+    "start": 151.27999877929688,
+    "end": 155.63999938964844,
+    "text": " But in the tech world, move fast and break things has been the mantra for a long, long"
+  },
+  {
+    "start": 155.63999938964844,
+    "end": 156.63999938964844,
+    "text": " time."
+  },
+  {
+    "start": 156.63999938964844,
+    "end": 158.83999633789062,
+    "text": " This is, no, you have to follow the rules."
+  },
+  {
+    "start": 158.83999633789062,
+    "end": 160.1199951171875,
+    "text": " The laws are slow."
+  },
+  {
+    "start": 160.1199951171875,
+    "end": 161.1199951171875,
+    "text": " Terribly slow."
+  },
+  {
+    "start": 161.1199951171875,
+    "end": 163.72000122070312,
+    "text": " Moore's law moves a lot faster than Parliament or Congress."
+  },
+  {
+    "start": 163.72000122070312,
+    "end": 164.72000122070312,
+    "text": " Right."
+  },
+  {
+    "start": 164.72000122070312,
+    "end": 168.55999755859375,
+    "text": " By the time a law is passed to regulate a specific algorithm, that algorithm is what?"
+  },
+  {
+    "start": 168.55999755859375,
+    "end": 170.1199951171875,
+    "text": " Three versions obsolete?"
+  },
+  {
+    "start": 170.1199951171875,
+    "end": 171.1199951171875,
+    "text": " Precisely."
+  },
+  {
+    "start": 171.1199951171875,
+    "end": 173.8800048828125,
+    "text": " That's why the second leg of the stool is ethical."
+  },
+  {
+    "start": 173.8800048828125,
+    "end": 175.94000244140625,
+    "text": " This component fills the gap."
+  },
+  {
+    "start": 175.94000244140625,
+    "end": 180.39999389648438,
+    "text": " It ensures you adhere to ethical principles, even when the law hasn't caught up."
+  },
+  {
+    "start": 180.39999389648438,
+    "end": 184.27999877929688,
+    "text": " It's the difference between technically legal and actually right."
+  },
+  {
+    "start": 184.27999877929688,
+    "end": 185.27999877929688,
+    "text": " And the third leg?"
+  },
+  {
+    "start": 185.27999877929688,
+    "end": 186.27999877929688,
+    "text": " Robust."
+  },
+  {
+    "start": 186.27999877929688,
+    "end": 188.44000244140625,
+    "text": " Both technically and socially."
+  },
+  {
+    "start": 188.44000244140625,
+    "end": 192.72000122070312,
+    "text": " Because you can have the most lawful, well-intentioned AI, but if it crashes every time it sees a"
+  },
+  {
+    "start": 192.72000122070312,
+    "end": 194.0800018310547,
+    "text": " pixel it doesn't recognize it."
+  },
+  {
+    "start": 194.0800018310547,
+    "end": 195.0800018310547,
+    "text": " Or it can be easily hacked."
+  },
+  {
+    "start": 195.0800018310547,
+    "end": 196.63999938964844,
+    "text": " Then it causes harm."
+  },
+  {
+    "start": 196.63999938964844,
+    "end": 198.67999267578125,
+    "text": " Unintentional harm is still harm."
+  },
+  {
+    "start": 198.67999267578125,
+    "end": 201.8000030517578,
+    "text": " So lawful, ethical, and robust."
+  },
+  {
+    "start": 201.8000030517578,
+    "end": 207.1999969482422,
+    "text": " The document then roots this whole ethical approach in something very specific."
+  },
+  {
+    "start": 207.1999969482422,
+    "end": 208.1999969482422,
+    "text": " Fundamental rights."
+  },
+  {
+    "start": 208.1999969482422,
+    "end": 209.1999969482422,
+    "text": " Yes."
+  },
+  {
+    "start": 209.1999969482422,
+    "end": 210.8000030517578,
+    "text": " The EU Charter, specifically."
+  },
+  {
+    "start": 210.8000030517578,
+    "end": 213.1999969482422,
+    "text": " This is so crucial because it changes the framing."
+  },
+  {
+    "start": 213.1999969482422,
+    "end": 215.9199981689453,
+    "text": " AI isn't an end in itself."
+  },
+  {
+    "start": 215.9199981689453,
+    "end": 218.0399932861328,
+    "text": " It's a tool for human flourishing."
+  },
+  {
+    "start": 218.0399932861328,
+    "end": 220.24000549316406,
+    "text": " I highlighted that phrase in my notes."
+  },
+  {
+    "start": 220.24000549316406,
+    "end": 221.24000549316406,
+    "text": " Human flourishing."
+  },
+  {
+    "start": 221.24000549316406,
+    "end": 226.55999755859375,
+    "text": " It's such a distinct shift from, you know, optimizing efficiency or maximizing engagement."
+  },
+  {
+    "start": 226.55999755859375,
+    "end": 227.55999755859375,
+    "text": " It is."
+  },
+  {
+    "start": 227.55999755859375,
+    "end": 229.75999450683594,
+    "text": " It sounds nice, but it feels hard to measure."
+  },
+  {
+    "start": 229.75999450683594,
+    "end": 231.16000366210938,
+    "text": " It is hard to measure."
+  },
+  {
+    "start": 231.16000366210938,
+    "end": 236.10000610351562,
+    "text": " But to make it concrete, the experts derive four ethical principles from those rights."
+  },
+  {
+    "start": 236.10000610351562,
+    "end": 237.10000610351562,
+    "text": " These are the non-negotiables."
+  },
+  {
+    "start": 237.10000610351562,
+    "end": 238.44000244140625,
+    "text": " Okay, let's run through them."
+  },
+  {
+    "start": 238.44000244140625,
+    "end": 239.44000244140625,
+    "text": " Principle one."
+  },
+  {
+    "start": 239.44000244140625,
+    "end": 240.72000122070312,
+    "text": " Respect for human autonomy."
+  },
+  {
+    "start": 240.72000122070312,
+    "end": 243.24000549316406,
+    "text": " This means humans stay in the driver's seat."
+  },
+  {
+    "start": 243.24000549316406,
+    "end": 247.9199981689453,
+    "text": " AI shouldn't hurt us or condition us or manipulate us."
+  },
+  {
+    "start": 247.9199981689453,
+    "end": 251.32000732421875,
+    "text": " It shouldn't deceive you into clicking something you wouldn't otherwise choose."
+  },
+  {
+    "start": 251.32000732421875,
+    "end": 253.9600067138672,
+    "text": " It's about preserving our self-determination."
+  },
+  {
+    "start": 253.9600067138672,
+    "end": 256.8399963378906,
+    "text": " Principle two is prevention of harm."
+  },
+  {
+    "start": 256.8399963378906,
+    "end": 258.2799987792969,
+    "text": " Safety first."
+  },
+  {
+    "start": 258.2799987792969,
+    "end": 264.2799987792969,
+    "text": " This covers physical integrity, like a robotic arm not swinging into a worker, but also mental"
+  },
+  {
+    "start": 264.2799987792969,
+    "end": 265.2799987792969,
+    "text": " integrity."
+  },
+  {
+    "start": 265.2799987792969,
+    "end": 268.3599853515625,
+    "text": " And, of course, protection from malicious use."
+  },
+  {
+    "start": 268.3599853515625,
+    "end": 270.9200134277344,
+    "text": " Principle three is the big one we hear about constantly."
+  },
+  {
+    "start": 270.9200134277344,
+    "end": 271.9200134277344,
+    "text": " Fairness."
+  },
+  {
+    "start": 271.9200134277344,
+    "end": 272.9200134277344,
+    "text": " Right."
+  },
+  {
+    "start": 272.9200134277344,
+    "end": 275.44000244140625,
+    "text": " This is about the equal distribution of benefits and costs."
+  },
+  {
+    "start": 275.44000244140625,
+    "end": 278.2799987792969,
+    "text": " It means avoiding unfair bias and discrimination."
+  },
+  {
+    "start": 278.2799987792969,
+    "end": 282.760009765625,
+    "text": " Basically, ensuring the AI doesn't work perfectly for one group of people while ruining"
+  },
+  {
+    "start": 282.760009765625,
+    "end": 283.8800048828125,
+    "text": " the lives of another."
+  },
+  {
+    "start": 283.9200134277344,
+    "end": 285.9200134277344,
+    "text": " And finally, principle four."
+  },
+  {
+    "start": 285.9200134277344,
+    "end": 287.1600036621094,
+    "text": " Explicability."
+  },
+  {
+    "start": 287.1600036621094,
+    "end": 288.6000061035156,
+    "text": " The black box problem."
+  },
+  {
+    "start": 288.6000061035156,
+    "end": 293.0400085449219,
+    "text": " If an algorithm affects your life, decides your credit, your job, whatever, you have"
+  },
+  {
+    "start": 293.0400085449219,
+    "end": 294.8599853515625,
+    "text": " the right to know how it made that decision."
+  },
+  {
+    "start": 294.8599853515625,
+    "end": 297.0799865722656,
+    "text": " You can't contest a decision you can't understand."
+  },
+  {
+    "start": 297.0799865722656,
+    "end": 300.9599914550781,
+    "text": " Now reading through these, they all sound noble, but my first thought was, these have"
+  },
+  {
+    "start": 300.9599914550781,
+    "end": 302.2799987792969,
+    "text": " to conflict, don't they?"
+  },
+  {
+    "start": 302.2799987792969,
+    "end": 303.2799987792969,
+    "text": " Absolutely."
+  },
+  {
+    "start": 303.2799987792969,
+    "end": 306.9200134277344,
+    "text": " You can't always have perfect fairness and perfect privacy and perfect safety all at"
+  },
+  {
+    "start": 306.9200134277344,
+    "end": 307.9200134277344,
+    "text": " once."
+  },
+  {
+    "start": 307.9200134277344,
+    "end": 311.20001220703125,
+    "text": " And that is the sharpest observation you can make here."
+  },
+  {
+    "start": 311.20001220703125,
+    "end": 314.79998779296875,
+    "text": " The document is surprisingly honest about these tensions."
+  },
+  {
+    "start": 314.79998779296875,
+    "end": 317.2799987792969,
+    "text": " It says there's no magic formula."
+  },
+  {
+    "start": 317.2799987792969,
+    "end": 319.0799865722656,
+    "text": " There are only tradeoffs."
+  },
+  {
+    "start": 319.0799865722656,
+    "end": 321.55999755859375,
+    "text": " The example that stood out to me was predictive policing."
+  },
+  {
+    "start": 321.55999755859375,
+    "end": 323.239990234375,
+    "text": " It's the classic dilemma."
+  },
+  {
+    "start": 323.239990234375,
+    "end": 327.239990234375,
+    "text": " On one hand, you could argue it serves the prevention of harm principle."
+  },
+  {
+    "start": 327.239990234375,
+    "end": 332.4800109863281,
+    "text": " If the data helps police stop a crime before it happens, aren't we making society safer?"
+  },
+  {
+    "start": 332.4800109863281,
+    "end": 337.67999267578125,
+    "text": " But on the other hand, you're using surveillance that just smashes into respect for human autonomy."
+  },
+  {
+    "start": 337.67999267578125,
+    "end": 338.67999267578125,
+    "text": " Right."
+  },
+  {
+    "start": 338.67999267578125,
+    "end": 343.0400085449219,
+    "text": " And on the other hand, the historical crime data is biased, which it almost always is."
+  },
+  {
+    "start": 343.0400085449219,
+    "end": 347.0799865722656,
+    "text": " You're violating fairness by targeting specific neighborhoods over and over."
+  },
+  {
+    "start": 347.0799865722656,
+    "end": 348.4800109863281,
+    "text": " So it's a direct clash."
+  },
+  {
+    "start": 348.4800109863281,
+    "end": 349.4800109863281,
+    "text": " Exactly."
+  },
+  {
+    "start": 349.4800109863281,
+    "end": 353.44000244140625,
+    "text": " Does the potential for safety outweigh the certainty of surveillance and bias?"
+  },
+  {
+    "start": 353.44000244140625,
+    "end": 355.44000244140625,
+    "text": " The guidelines don't give a yes or no."
+  },
+  {
+    "start": 355.44000244140625,
+    "end": 358.6000061035156,
+    "text": " They say this tension must be acknowledged, debated, and reasoned out."
+  },
+  {
+    "start": 358.6000061035156,
+    "end": 361.0799865722656,
+    "text": " You can't just pretend the tradeoff doesn't exist."
+  },
+  {
+    "start": 361.0799865722656,
+    "end": 362.8800048828125,
+    "text": " That moves us perfectly into the how."
+  },
+  {
+    "start": 362.8800048828125,
+    "end": 365.20001220703125,
+    "text": " Theory is great, but engineers need requirements."
+  },
+  {
+    "start": 365.20001220703125,
+    "end": 366.2799987792969,
+    "text": " They need specs."
+  },
+  {
+    "start": 366.2799987792969,
+    "end": 368.4800109863281,
+    "text": " And chapter two of the source lists seven of them."
+  },
+  {
+    "start": 368.4800109863281,
+    "end": 370.3999938964844,
+    "text": " This is really the meat of the document."
+  },
+  {
+    "start": 370.3999938964844,
+    "end": 374.44000244140625,
+    "text": " This is the bridge between be ethical and write code."
+  },
+  {
+    "start": 374.44000244140625,
+    "end": 375.44000244140625,
+    "text": " Okay."
+  },
+  {
+    "start": 375.44000244140625,
+    "end": 378.0400085449219,
+    "text": " Requirement one is human agency and oversight."
+  },
+  {
+    "start": 378.0400085449219,
+    "end": 379.7200012207031,
+    "text": " This goes back to autonomy."
+  },
+  {
+    "start": 379.7200012207031,
+    "end": 382.8800048828125,
+    "text": " The document lists three different governance mechanisms."
+  },
+  {
+    "start": 382.8800048828125,
+    "end": 386.3599853515625,
+    "text": " HITL, HOTL, and HIC."
+  },
+  {
+    "start": 386.3599853515625,
+    "end": 389.8399963378906,
+    "text": " Human in the loop, human on the loop, and human in command."
+  },
+  {
+    "start": 389.8399963378906,
+    "end": 391.55999755859375,
+    "text": " It's a gradient of control."
+  },
+  {
+    "start": 391.55999755859375,
+    "end": 392.6400146484375,
+    "text": " Let's break that down."
+  },
+  {
+    "start": 392.6400146484375,
+    "end": 393.6400146484375,
+    "text": " Human in the loop."
+  },
+  {
+    "start": 393.6400146484375,
+    "end": 395.1199951171875,
+    "text": " That's the tightest control."
+  },
+  {
+    "start": 395.1199951171875,
+    "end": 400.9200134277344,
+    "text": " The AI makes a suggestion, but a human has to click approve for every single action."
+  },
+  {
+    "start": 400.9200134277344,
+    "end": 402.9599914550781,
+    "text": " But let me play devil's advocate here."
+  },
+  {
+    "start": 402.9599914550781,
+    "end": 408.8399963378906,
+    "text": " If you have an AI processing 10,000 loan applications an hour, is human in the loop even real?"
+  },
+  {
+    "start": 408.8399963378906,
+    "end": 409.8399963378906,
+    "text": " That's a huge risk."
+  },
+  {
+    "start": 409.8399963378906,
+    "end": 413.1600036621094,
+    "text": " Or is the human just a rubber stamp because they can't possibly review that fast?"
+  },
+  {
+    "start": 413.1600036621094,
+    "end": 414.6400146484375,
+    "text": " It's called automation bias."
+  },
+  {
+    "start": 414.6400146484375,
+    "end": 418.67999267578125,
+    "text": " The human just trusts the machine too much or gets fatigued and just clicks yes, yes,"
+  },
+  {
+    "start": 418.67999267578125,
+    "end": 419.67999267578125,
+    "text": " yes."
+  },
+  {
+    "start": 419.67999267578125,
+    "end": 421.0799865722656,
+    "text": " The guidelines warn about this."
+  },
+  {
+    "start": 421.0799865722656,
+    "end": 423.2799987792969,
+    "text": " Just having a human sitting there isn't enough."
+  },
+  {
+    "start": 423.2799987792969,
+    "end": 425.8399963378906,
+    "text": " They need to have the actual capacity to override the system."
+  },
+  {
+    "start": 425.8399963378906,
+    "end": 426.8399963378906,
+    "text": " Okay."
+  },
+  {
+    "start": 426.8399963378906,
+    "end": 427.8399963378906,
+    "text": " So then you have human on the loop."
+  },
+  {
+    "start": 427.8399963378906,
+    "end": 430.32000732421875,
+    "text": " Where the human monitors and just steps in if things look weird."
+  },
+  {
+    "start": 430.32000732421875,
+    "end": 431.67999267578125,
+    "text": " And human in command."
+  },
+  {
+    "start": 431.67999267578125,
+    "end": 436.4800109863281,
+    "text": " Where the human decides when the system runs and when it dies, which brings up the stop"
+  },
+  {
+    "start": 436.4800109863281,
+    "end": 437.4800109863281,
+    "text": " button."
+  },
+  {
+    "start": 437.4800109863281,
+    "end": 438.4800109863281,
+    "text": " Ah, yes."
+  },
+  {
+    "start": 438.4800109863281,
+    "end": 439.4800109863281,
+    "text": " The big red button."
+  },
+  {
+    "start": 439.4800109863281,
+    "end": 443.9200134277344,
+    "text": " The requirement explicitly mentions the capability to safely abort an operation."
+  },
+  {
+    "start": 443.9200134277344,
+    "end": 449.0799865722656,
+    "text": " It sounds obvious, but a kill switch that actually works and doesn't cause a catastrophe"
+  },
+  {
+    "start": 449.0799865722656,
+    "end": 452.8399963378906,
+    "text": " when you hit it is a very complex engineering challenge."
+  },
+  {
+    "start": 453.4800109863281,
+    "end": 457.7200012207031,
+    "text": " Let's look at requirement two, technical robustness and safety."
+  },
+  {
+    "start": 457.7200012207031,
+    "end": 461.3599853515625,
+    "text": " We touched on this, but I want to zoom in on resilience to attack."
+  },
+  {
+    "start": 461.3599853515625,
+    "end": 463.739990234375,
+    "text": " The source talks about data poisoning."
+  },
+  {
+    "start": 463.739990234375,
+    "end": 466.0799865722656,
+    "text": " This isn't just someone guessing your password, is it?"
+  },
+  {
+    "start": 466.0799865722656,
+    "end": 467.0799865722656,
+    "text": " No, no."
+  },
+  {
+    "start": 467.0799865722656,
+    "end": 468.0799865722656,
+    "text": " This is much more insidious."
+  },
+  {
+    "start": 468.0799865722656,
+    "end": 471.9200134277344,
+    "text": " In traditional cybersecurity, hackers try to break the wall to steal data."
+  },
+  {
+    "start": 471.9200134277344,
+    "end": 476.239990234375,
+    "text": " With data poisoning, the attacker feeds bad examples to the AI during training."
+  },
+  {
+    "start": 476.239990234375,
+    "end": 477.9599914550781,
+    "text": " They don't break the system."
+  },
+  {
+    "start": 477.9599914550781,
+    "end": 479.239990234375,
+    "text": " They change the system's mind."
+  },
+  {
+    "start": 479.239990234375,
+    "end": 480.8399963378906,
+    "text": " So they teach it to be wrong."
+  },
+  {
+    "start": 480.8399963378906,
+    "end": 481.8399963378906,
+    "text": " Exactly."
+  },
+  {
+    "start": 481.8399963378906,
+    "end": 485.3999938964844,
+    "text": " They're even teaching a self-driving car that a stop sign is actually a speed limit"
+  },
+  {
+    "start": 485.3999938964844,
+    "end": 489.6000061035156,
+    "text": " 45 sign by feeding it thousands of corrupted images."
+  },
+  {
+    "start": 489.6000061035156,
+    "end": 492.79998779296875,
+    "text": " The software works perfectly, but its logic is deadly."
+  },
+  {
+    "start": 492.79998779296875,
+    "end": 493.79998779296875,
+    "text": " That's terrifying."
+  },
+  {
+    "start": 493.79998779296875,
+    "end": 496.8399963378906,
+    "text": " It's why robustness is a totally different beast in AI."
+  },
+  {
+    "start": 496.8399963378906,
+    "end": 499.67999267578125,
+    "text": " Requirement three is privacy and data governance."
+  },
+  {
+    "start": 499.67999267578125,
+    "end": 505.55999755859375,
+    "text": " Now, we all know about things like GDPR, but the source focuses on something called inference"
+  },
+  {
+    "start": 505.55999755859375,
+    "end": 506.9599914550781,
+    "text": " risks."
+  },
+  {
+    "start": 506.9599914550781,
+    "end": 509.20001220703125,
+    "text": " This part actually unsettled me."
+  },
+  {
+    "start": 509.20001220703125,
+    "end": 510.2799987792969,
+    "text": " It should."
+  },
+  {
+    "start": 510.2799987792969,
+    "end": 516.4000244140625,
+    "text": " We tend to think privacy means, okay, I won't tell the app my medical history, but AI is"
+  },
+  {
+    "start": 516.4000244140625,
+    "end": 518.0,
+    "text": " an inference machine."
+  },
+  {
+    "start": 518.0,
+    "end": 519.4000244140625,
+    "text": " It's the digital shadow concept."
+  },
+  {
+    "start": 519.4000244140625,
+    "end": 520.4000244140625,
+    "text": " That's it."
+  },
+  {
+    "start": 520.4000244140625,
+    "end": 521.4000244140625,
+    "text": " Exactly."
+  },
+  {
+    "start": 521.4000244140625,
+    "end": 522.4000244140625,
+    "text": " Yeah."
+  },
+  {
+    "start": 522.4000244140625,
+    "end": 524.6799926757812,
+    "text": " You might not tell an algorithm your political views or your sexual orientation, but based"
+  },
+  {
+    "start": 524.6799926757812,
+    "end": 528.5999755859375,
+    "text": " on your location data, your typing speed, the time of day you browse."
+  },
+  {
+    "start": 528.5999755859375,
+    "end": 529.5999755859375,
+    "text": " Your grocery list."
+  },
+  {
+    "start": 529.5999755859375,
+    "end": 530.5999755859375,
+    "text": " Your grocery list."
+  },
+  {
+    "start": 530.5999755859375,
+    "end": 534.1599731445312,
+    "text": " The AI can infer those details with a frighteningly high accuracy."
+  },
+  {
+    "start": 534.1599731445312,
+    "end": 537.8800048828125,
+    "text": " So even if I keep my data private, the AI just guesses it anyway."
+  },
+  {
+    "start": 537.8800048828125,
+    "end": 541.5999755859375,
+    "text": " And once it guesses, it treats that inference as a fact."
+  },
+  {
+    "start": 541.5999755859375,
+    "end": 545.5599975585938,
+    "text": " The guidelines are clear that this inferred data needs to be treated as sensitive, even"
+  },
+  {
+    "start": 545.5599975585938,
+    "end": 547.0,
+    "text": " if you never disclosed it."
+  },
+  {
+    "start": 547.0,
+    "end": 549.52001953125,
+    "text": " Moving to requirement four, transparency."
+  },
+  {
+    "start": 549.52001953125,
+    "end": 553.6400146484375,
+    "text": " There's a specific rule here that I think everyone listening will appreciate, identification."
+  },
+  {
+    "start": 553.6400146484375,
+    "end": 554.6400146484375,
+    "text": " It's simple."
+  },
+  {
+    "start": 554.6400146484375,
+    "end": 556.8800048828125,
+    "text": " AI systems must not represent themselves as humans."
+  },
+  {
+    "start": 556.8800048828125,
+    "end": 560.8800048828125,
+    "text": " No more, hi, I'm Sarah from the electric company when it's clearly a bot."
+  },
+  {
+    "start": 560.8800048828125,
+    "end": 562.0,
+    "text": " It's deceptive."
+  },
+  {
+    "start": 562.0,
+    "end": 565.2000122070312,
+    "text": " You have a right to know if you are interacting with a machine."
+  },
+  {
+    "start": 565.2000122070312,
+    "end": 570.719970703125,
+    "text": " If a chatbot mimics human emotion or, you know, it pauses to type, just to trick you."
+  },
+  {
+    "start": 570.719970703125,
+    "end": 572.7999877929688,
+    "text": " That fails the transparency test."
+  },
+  {
+    "start": 572.7999877929688,
+    "end": 573.7999877929688,
+    "text": " Completely."
+  },
+  {
+    "start": 573.7999877929688,
+    "end": 578.4400024414062,
+    "text": " Requirement five, diversity, non-discrimination, and fairness."
+  },
+  {
+    "start": 578.4400024414062,
+    "end": 582.760009765625,
+    "text": " We know about bias in data, but the document suggests a solution that isn't about code"
+  },
+  {
+    "start": 582.760009765625,
+    "end": 583.760009765625,
+    "text": " at all."
+  },
+  {
+    "start": 583.760009765625,
+    "end": 585.47998046875,
+    "text": " It's about team composition."
+  },
+  {
+    "start": 585.47998046875,
+    "end": 587.1199951171875,
+    "text": " This is so critical."
+  },
+  {
+    "start": 587.1199951171875,
+    "end": 591.5599975585938,
+    "text": " If your development team is five guys from the same university who all grew up in the"
+  },
+  {
+    "start": 591.5599975585938,
+    "end": 594.9600219726562,
+    "text": " same demographic, they are going to have the same blind spots."
+  },
+  {
+    "start": 595.0,
+    "end": 596.0,
+    "text": " They're not trying to be biased."
+  },
+  {
+    "start": 596.0,
+    "end": 597.0,
+    "text": " No."
+  },
+  {
+    "start": 597.0,
+    "end": 600.4000244140625,
+    "text": " They just literally cannot see the problems that someone from a different background would"
+  },
+  {
+    "start": 600.4000244140625,
+    "end": 601.6799926757812,
+    "text": " spot in five seconds."
+  },
+  {
+    "start": 601.6799926757812,
+    "end": 604.760009765625,
+    "text": " So diversity isn't just an HR box to tick."
+  },
+  {
+    "start": 604.760009765625,
+    "end": 606.8400268554688,
+    "text": " It's a quality control mechanism."
+  },
+  {
+    "start": 606.8400268554688,
+    "end": 608.9600219726562,
+    "text": " It's a robustness mechanism."
+  },
+  {
+    "start": 608.9600219726562,
+    "end": 612.3599853515625,
+    "text": " Diverse teams build code that breaks less often in the real world."
+  },
+  {
+    "start": 612.3599853515625,
+    "end": 615.1199951171875,
+    "text": " Requirement six, societal and environmental well-being."
+  },
+  {
+    "start": 615.1199951171875,
+    "end": 619.9600219726562,
+    "text": " This is the first time I've really seen green AI emphasized in a foundational document"
+  },
+  {
+    "start": 619.9600219726562,
+    "end": 620.9600219726562,
+    "text": " like this."
+  },
+  {
+    "start": 620.9600219726562,
+    "end": 622.6400146484375,
+    "text": " It's a huge issue."
+  },
+  {
+    "start": 622.6400146484375,
+    "end": 627.0800170898438,
+    "text": " Developing a large language model consumes a staggering amount of electricity and water"
+  },
+  {
+    "start": 627.0800170898438,
+    "end": 628.280029296875,
+    "text": " for cooling."
+  },
+  {
+    "start": 628.280029296875,
+    "end": 631.9199829101562,
+    "text": " The guidelines ask developers to assess that cost."
+  },
+  {
+    "start": 631.9199829101562,
+    "end": 635.9199829101562,
+    "text": " Is the smartness of this model worth the carbon footprint?"
+  },
+  {
+    "start": 635.9199829101562,
+    "end": 638.52001953125,
+    "text": " And it also asks about the impact on democracy."
+  },
+  {
+    "start": 638.52001953125,
+    "end": 641.760009765625,
+    "text": " Which is so prescient, given this was written in 2019."
+  },
+  {
+    "start": 641.760009765625,
+    "end": 646.3200073242188,
+    "text": " It asks, does this system undermine democratic processes?"
+  },
+  {
+    "start": 646.3200073242188,
+    "end": 648.1199951171875,
+    "text": " Does it create echo chambers?"
+  },
+  {
+    "start": 648.1199951171875,
+    "end": 649.6400146484375,
+    "text": " Does it polarize discourse?"
+  },
+  {
+    "start": 649.6400146484375,
+    "end": 650.6400146484375,
+    "text": " Right."
+  },
+  {
+    "start": 650.6400146484375,
+    "end": 654.719970703125,
+    "text": " If your algorithm maximizes engagement by making people angry, it is not trustworthy."
+  },
+  {
+    "start": 654.719970703125,
+    "end": 658.2000122070312,
+    "text": " Finally, requirement seven, accountability."
+  },
+  {
+    "start": 658.2000122070312,
+    "end": 659.8800048828125,
+    "text": " This brings us to audits."
+  },
+  {
+    "start": 659.8800048828125,
+    "end": 663.4000244140625,
+    "text": " If an algorithm affects fundamental rights, it needs to be auditable."
+  },
+  {
+    "start": 663.4000244140625,
+    "end": 666.239990234375,
+    "text": " And critically, the source calls for whistleblower protection."
+  },
+  {
+    "start": 666.239990234375,
+    "end": 669.3400268554688,
+    "text": " Which implies that the people building these things are the first line of defense."
+  },
+  {
+    "start": 669.3400268554688,
+    "end": 670.6199951171875,
+    "text": " They have to be."
+  },
+  {
+    "start": 670.6199951171875,
+    "end": 675.0399780273438,
+    "text": " If an engineer sees that a system is behaving unethically, they need a safe channel to report"
+  },
+  {
+    "start": 675.0399780273438,
+    "end": 676.6400146484375,
+    "text": " it without getting fired."
+  },
+  {
+    "start": 676.6400146484375,
+    "end": 679.6400146484375,
+    "text": " NGOs and trade unions also need a way to flag issues."
+  },
+  {
+    "start": 679.6400146484375,
+    "end": 682.719970703125,
+    "text": " So we have the seven requirements, but how do you actually check them?"
+  },
+  {
+    "start": 682.719970703125,
+    "end": 684.3200073242188,
+    "text": " The document offers a toolkit."
+  },
+  {
+    "start": 684.3200073242188,
+    "end": 688.1199951171875,
+    "text": " Yeah, it splits this into technical and non-technical methods."
+  },
+  {
+    "start": 688.1199951171875,
+    "end": 692.5999755859375,
+    "text": " Technical methods include architectures for trustworthy AI, which is like building limits"
+  },
+  {
+    "start": 692.5999755859375,
+    "end": 693.5999755859375,
+    "text": " into the code."
+  },
+  {
+    "start": 693.5999755859375,
+    "end": 695.5999755859375,
+    "text": " But I want to talk about red teaming."
+  },
+  {
+    "start": 695.5999755859375,
+    "end": 697.239990234375,
+    "text": " Ah, this is a favorite of mine."
+  },
+  {
+    "start": 697.239990234375,
+    "end": 698.7999877929688,
+    "text": " It just flips the script."
+  },
+  {
+    "start": 698.7999877929688,
+    "end": 700.52001953125,
+    "text": " Usually you pay people to build stuff."
+  },
+  {
+    "start": 700.52001953125,
+    "end": 702.1199951171875,
+    "text": " Here you pay them to break it."
+  },
+  {
+    "start": 702.1199951171875,
+    "end": 703.1199951171875,
+    "text": " Exactly."
+  },
+  {
+    "start": 703.1199951171875,
+    "end": 708.280029296875,
+    "text": " You hire a red team of ethical hackers and social scientists to attack your AI."
+  },
+  {
+    "start": 708.280029296875,
+    "end": 709.7999877929688,
+    "text": " Try to poison the data."
+  },
+  {
+    "start": 709.7999877929688,
+    "end": 711.760009765625,
+    "text": " Try to make it spout hate speech."
+  },
+  {
+    "start": 711.760009765625,
+    "end": 714.47998046875,
+    "text": " You need to find the cracks before the bad guys do."
+  },
+  {
+    "start": 714.47998046875,
+    "end": 718.0599975585938,
+    "text": " That feels like a massive cultural shift for engineering teams."
+  },
+  {
+    "start": 718.0599975585938,
+    "end": 721.0800170898438,
+    "text": " You have to be willing to let someone tear your baby apart."
+  },
+  {
+    "start": 721.0800170898438,
+    "end": 725.2000122070312,
+    "text": " It requires a lot of humility, but it's necessary."
+  },
+  {
+    "start": 725.2000122070312,
+    "end": 728.239990234375,
+    "text": " The document also provides an assessment list."
+  },
+  {
+    "start": 728.239990234375,
+    "end": 733.0,
+    "text": " It looks like a checklist, but the experts are very careful to say, do not just tick"
+  },
+  {
+    "start": 733.0,
+    "end": 734.0,
+    "text": " these boxes."
+  },
+  {
+    "start": 734.0,
+    "end": 735.0,
+    "text": " Right."
+  },
+  {
+    "start": 735.0,
+    "end": 736.280029296875,
+    "text": " It's not a tax return where you file it and forget it."
+  },
+  {
+    "start": 736.280029296875,
+    "end": 738.0,
+    "text": " It's a continuous cycle."
+  },
+  {
+    "start": 738.0,
+    "end": 739.0,
+    "text": " Assessment."
+  },
+  {
+    "start": 739.0,
+    "end": 740.0,
+    "text": " Use."
+  },
+  {
+    "start": 740.0,
+    "end": 741.0,
+    "text": " Analysis."
+  },
+  {
+    "start": 741.0,
+    "end": 742.0,
+    "text": " Redesign."
+  },
+  {
+    "start": 742.0,
+    "end": 743.0,
+    "text": " You have to keep asking questions."
+  },
+  {
+    "start": 743.0,
+    "end": 744.0,
+    "text": " Constantly."
+  },
+  {
+    "start": 744.0,
+    "end": 746.3200073242188,
+    "text": " Did the system behave unexpectedly last week?"
+  },
+  {
+    "start": 746.3200073242188,
+    "end": 748.4400024414062,
+    "text": " Has the user demographic changed?"
+  },
+  {
+    "start": 748.4400024414062,
+    "end": 752.8800048828125,
+    "text": " If you treat ethics as a one-time compliance task, you've already failed."
+  },
+  {
+    "start": 752.8800048828125,
+    "end": 754.52001953125,
+    "text": " We've covered the what and the how."
+  },
+  {
+    "start": 754.52001953125,
+    "end": 757.02001953125,
+    "text": " Now I want to look at the so what."
+  },
+  {
+    "start": 757.02001953125,
+    "end": 762.9199829101562,
+    "text": " The document ends with a reality check on opportunities versus risks, because the upside"
+  },
+  {
+    "start": 762.9199829101562,
+    "end": 764.1599731445312,
+    "text": " is huge."
+  },
+  {
+    "start": 764.1599731445312,
+    "end": 765.1599731445312,
+    "text": " Massive."
+  },
+  {
+    "start": 765.1599731445312,
+    "end": 770.0800170898438,
+    "text": " The source highlights healthcare AI detecting cancer earlier than any human doctor could."
+  },
+  {
+    "start": 770.0800170898438,
+    "end": 774.0399780273438,
+    "text": " Or sustainability smart grids balancing energy flow to fight climate change."
+  },
+  {
+    "start": 774.0399780273438,
+    "end": 776.6799926757812,
+    "text": " Or education personalized learning for every child."
+  },
+  {
+    "start": 776.6799926757812,
+    "end": 778.1199951171875,
+    "text": " The potential is incredible."
+  },
+  {
+    "start": 778.1199951171875,
+    "end": 782.47998046875,
+    "text": " But the expert group lists some specific critical concerns."
+  },
+  {
+    "start": 782.47998046875,
+    "end": 784.6599731445312,
+    "text": " These are the things that keep them up at night."
+  },
+  {
+    "start": 784.6599731445312,
+    "end": 789.260009765625,
+    "text": " One distinction they make is between identification and tracking."
+  },
+  {
+    "start": 789.260009765625,
+    "end": 790.9199829101562,
+    "text": " This is vital."
+  },
+  {
+    "start": 790.9199829101562,
+    "end": 795.1199951171875,
+    "text": " Identification is verifying you are who you say you are to give you access, like unlocking"
+  },
+  {
+    "start": 795.1199951171875,
+    "end": 796.47998046875,
+    "text": " your phone."
+  },
+  {
+    "start": 796.47998046875,
+    "end": 799.5999755859375,
+    "text": " Tracking is following where you go, who you meet, what you do."
+  },
+  {
+    "start": 799.5999755859375,
+    "end": 804.1199951171875,
+    "text": " The source warns that we are sliding dangerously close to mass surveillance under the guise"
+  },
+  {
+    "start": 804.1199951171875,
+    "end": 805.4000244140625,
+    "text": " of security."
+  },
+  {
+    "start": 805.4000244140625,
+    "end": 806.7999877929688,
+    "text": " Then there's citizen scoring."
+  },
+  {
+    "start": 806.7999877929688,
+    "end": 809.239990234375,
+    "text": " And we need to be clear here, this isn't a credit score."
+  },
+  {
+    "start": 809.239990234375,
+    "end": 810.239990234375,
+    "text": " No."
+  },
+  {
+    "start": 810.239990234375,
+    "end": 813.719970703125,
+    "text": " A credit score rates your ability to pay back a loan."
+  },
+  {
+    "start": 813.719970703125,
+    "end": 818.3599853515625,
+    "text": " Normative citizen scoring rates your moral personality or your civic value."
+  },
+  {
+    "start": 818.4400024414062,
+    "end": 820.8800048828125,
+    "text": " The document is incredibly firm on this."
+  },
+  {
+    "start": 820.8800048828125,
+    "end": 826.47998046875,
+    "text": " It says raiding humans on their behavior to deny them services or rights endangers human"
+  },
+  {
+    "start": 826.47998046875,
+    "end": 827.47998046875,
+    "text": " autonomy."
+  },
+  {
+    "start": 827.47998046875,
+    "end": 829.239990234375,
+    "text": " It's fundamentally anti-democratic."
+  },
+  {
+    "start": 829.239990234375,
+    "end": 831.4000244140625,
+    "text": " Another major red flag is law W.S."
+  },
+  {
+    "start": 831.4000244140625,
+    "end": 833.9600219726562,
+    "text": " legal autonomous weapon systems."
+  },
+  {
+    "start": 833.9600219726562,
+    "end": 835.219970703125,
+    "text": " Killer robots, effectively."
+  },
+  {
+    "start": 835.219970703125,
+    "end": 839.8400268554688,
+    "text": " The source cites the European Parliament calling for a ban on weapons that select and engage"
+  },
+  {
+    "start": 839.8400268554688,
+    "end": 842.4199829101562,
+    "text": " targets without a human saying fire."
+  },
+  {
+    "start": 842.4199829101562,
+    "end": 847.6799926757812,
+    "text": " The risk of an arms race and just the moral hazard of an algorithm deciding who lives"
+  },
+  {
+    "start": 847.6799926757812,
+    "end": 848.6799926757812,
+    "text": " and dies."
+  },
+  {
+    "start": 848.6799926757812,
+    "end": 849.6799926757812,
+    "text": " Yeah."
+  },
+  {
+    "start": 849.6799926757812,
+    "end": 850.6799926757812,
+    "text": " It's just too high."
+  },
+  {
+    "start": 850.6799926757812,
+    "end": 853.8800048828125,
+    "text": " It removes the weight of moral responsibility from warfare."
+  },
+  {
+    "start": 853.8800048828125,
+    "end": 856.4400024414062,
+    "text": " The last risk mentioned is covert A.I."
+  },
+  {
+    "start": 856.4400024414062,
+    "end": 858.239990234375,
+    "text": " This goes back to transparency."
+  },
+  {
+    "start": 858.239990234375,
+    "end": 864.1599731445312,
+    "text": " If we allow A.I. to blur the line between human and machine, we risk manipulation."
+  },
+  {
+    "start": 864.1599731445312,
+    "end": 868.2000122070312,
+    "text": " If you think you're confiding in a sympathetic human, but it's actually a bot program to"
+  },
+  {
+    "start": 868.2000122070312,
+    "end": 869.9199829101562,
+    "text": " extract data or sell you something."
+  },
+  {
+    "start": 869.9199829101562,
+    "end": 871.47998046875,
+    "text": " That's a huge violation of trust."
+  },
+  {
+    "start": 871.47998046875,
+    "end": 872.47998046875,
+    "text": " It is."
+  },
+  {
+    "start": 872.47998046875,
+    "end": 874.1400146484375,
+    "text": " We shouldn't be building emotional attachments to software."
+  },
+  {
+    "start": 874.1400146484375,
+    "end": 876.4600219726562,
+    "text": " So bringing this all together, we started with a bridge."
+  },
+  {
+    "start": 876.4600219726562,
+    "end": 879.260009765625,
+    "text": " We trust the bridge because of physics and laws."
+  },
+  {
+    "start": 879.260009765625,
+    "end": 880.780029296875,
+    "text": " Can we ever get there with A.I.?"
+  },
+  {
+    "start": 880.780029296875,
+    "end": 884.8599853515625,
+    "text": " The source argues that we need to view this as a socio-technical system."
+  },
+  {
+    "start": 884.8599853515625,
+    "end": 886.0599975585938,
+    "text": " It's not just the code."
+  },
+  {
+    "start": 886.0599975585938,
+    "end": 889.9400024414062,
+    "text": " It's the code, plus the humans, plus the laws, plus the environment."
+  },
+  {
+    "start": 889.9400024414062,
+    "end": 893.5800170898438,
+    "text": " But there's a philosophical nugget at the end of the document that really stuck with"
+  },
+  {
+    "start": 893.5800170898438,
+    "end": 894.5800170898438,
+    "text": " me."
+  },
+  {
+    "start": 894.5800170898438,
+    "end": 897.260009765625,
+    "text": " It says trust is something we give to people."
+  },
+  {
+    "start": 897.260009765625,
+    "end": 898.260009765625,
+    "text": " We trust people."
+  },
+  {
+    "start": 898.260009765625,
+    "end": 899.7000122070312,
+    "text": " We rely on machines."
+  },
+  {
+    "start": 899.7000122070312,
+    "end": 901.260009765625,
+    "text": " That's the crux of it, isn't it?"
+  },
+  {
+    "start": 901.260009765625,
+    "end": 905.9400024414062,
+    "text": " If an A.I. is a black box that we can't explain, we can't truly trust it."
+  },
+  {
+    "start": 905.9400024414062,
+    "end": 909.0999755859375,
+    "text": " We're just relying on the integrity of the people who built it."
+  },
+  {
+    "start": 909.0999755859375,
+    "end": 915.0999755859375,
+    "text": " So trustworthy A.I. is really about proving that the people behind the curtain have done"
+  },
+  {
+    "start": 915.0999755859375,
+    "end": 916.1799926757812,
+    "text": " their homework."
+  },
+  {
+    "start": 916.1799926757812,
+    "end": 917.1799926757812,
+    "text": " That is the takeaway."
+  },
+  {
+    "start": 917.1799926757812,
+    "end": 919.47998046875,
+    "text": " So here's the challenge for you listening."
+  },
+  {
+    "start": 919.47998046875,
+    "end": 924.5800170898438,
+    "text": " Next time you interact with a system, a loan app, a hiring bot, a smart assistant, ask"
+  },
+  {
+    "start": 924.5800170898438,
+    "end": 925.5800170898438,
+    "text": " the hard questions."
+  },
+  {
+    "start": 925.5800170898438,
+    "end": 927.3200073242188,
+    "text": " Is it transparent?"
+  },
+  {
+    "start": 927.3200073242188,
+    "end": 929.1799926757812,
+    "text": " Is there a human in the loop?"
+  },
+  {
+    "start": 929.1799926757812,
+    "end": 931.0599975585938,
+    "text": " Do you know why it made that decision?"
+  },
+  {
+    "start": 931.0599975585938,
+    "end": 933.1799926757812,
+    "text": " Don't settle for the computer said so."
+  },
+  {
+    "start": 933.1799926757812,
+    "end": 934.5399780273438,
+    "text": " Demand the blueprints."
+  },
+  {
+    "start": 934.5399780273438,
+    "end": 937.2999877929688,
+    "text": " Until the next deep dive, stay curious."
+  }
+]
