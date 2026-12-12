@@ -1,0 +1,112 @@
+# Lab Proof — Chunking Strategies for RAG
+
+## 1. Objective
+
+Explore and compare different chunking strategies for a RAG system using a Trustworthy AI PDF document and a podcast transcript.
+
+## 2. Files
+
+- [chunking_strategies.ipynb](chunking_strategies.ipynb) — Initial chunking strategies.
+- [semantinc_chunking.ipynb](semantinc_chunking.ipynb) — Semantic chunking and Steps 5–8.
+- [Trustworthy_AI_Framework.pdf](Trustworthy_AI_Framework.pdf) — Original PDF document.
+- [Trustworthy_ai.pdf.txt](Trustworthy_ai.pdf.txt) — Extracted PDF text.
+- [Trustworthy_ai_podcast.txt](Trustworthy_ai_podcast.txt) — Podcast transcript.
+- [The_Blueprint_For_Trustworthy_AI_compreesed.mp3](The_Blueprint_For_Trustworthy_AI_compreesed.mp3) — Original podcast audio (MP3).
+- [The_Blueprint_For_Trustworthy_AI.m4a](The_Blueprint_For_Trustworthy_AI.m4a) — Original podcast audio (M4A).
+
+## 3. Input
+
+- PDF document: Trustworthy AI Framework.
+- Podcast transcript: Trustworthy AI podcast.
+- PDF text length: 7,804 characters.
+- Podcast text length: 16,463 characters.
+
+## 4. Chunking Strategies and Results
+
+| Strategy | PDF Chunks | Podcast Chunks |
+|---|---:|---:|
+| Fixed-size | 10 | 21 |
+| Recursive | 11 | 21 |
+| Token-based | 5 | 8 |
+| Semantic | 25* | Not tested |
+
+*Semantic chunking was applied only to the first 5,000 characters of the PDF.*
+
+## 5. Evidence and Analysis
+
+The exercise compared chunk sizes, inspected chunk boundaries and evaluated sentence and paragraph preservation.
+
+Paragraph boundary results for the PDF:
+
+| Strategy | Boundaries that may break paragraphs |
+|---|---:|
+| Fixed-size | 7 out of 9 |
+| Recursive | 0 out of 10 |
+| Token-based | 4 out of 4 |
+| Semantic | 8 out of 24 |
+
+Sentence boundary results for the PDF:
+
+| Strategy | Boundaries that may break sentences |
+|---|---:|
+| Fixed-size | 8 out of 9 |
+| Recursive | 6 out of 10 |
+| Token-based | 4 out of 4 |
+| Semantic | 24 out of 24 |
+
+Recursive chunking performed best at preserving paragraph boundaries in this test.
+
+## 6. Example Run
+
+Input: Trustworthy AI PDF text.
+
+The text was processed using `RecursiveCharacterTextSplitter` with:
+
+- Chunk size: 1,000 characters
+- Chunk overlap: 200 characters
+- Separators: paragraph breaks, line breaks, sentence breaks, spaces and characters.
+
+Output: 11 PDF chunks.
+
+## 7. Failure or Limitation
+
+During the exercise, the `langchain_text_splitters` package was initially missing in Google Colab. This was resolved by installing `langchain-text-splitters`.
+
+Semantic chunking was tested only on the first 5,000 characters of the PDF, so its results are not directly comparable with the full-document results.
+
+The sentence and paragraph boundary checks are heuristic estimates rather than complete linguistic evaluations.
+
+## 8. Final Recommendations
+
+### For PDF Documents
+
+**Recommended Strategy:** Recursive chunking.
+
+**Reasoning:**
+- Preserved paragraph boundaries best in the test.
+- Maintained document structure.
+- Tested settings: 1,000 characters per chunk and 200 characters overlap.
+
+### For Podcast Transcripts
+
+**Recommended Strategy:** Recursive chunking.
+
+**Reasoning:**
+- Helps preserve sentence and topic context.
+- Suitable for longer transcripts containing different topics.
+- Recommended starting settings: 1,000 characters per chunk and 200 characters overlap.
+
+### Trade-offs Summary
+
+| Strategy | Pros | Cons | Best For |
+|---|---|---|---|
+| Fixed-Size | Simple and predictable | Can break sentences and context | Uniform content |
+| Recursive | Preserves structure and paragraph boundaries | Requires separator configuration | Structured documents and transcripts |
+| Token-Based | Controls token count accurately | Requires a tokenizer and may split sentences | LLM integration |
+| Semantic | Groups related content by meaning | Requires embeddings and more processing | Complex content |
+
+## 9. Conclusion
+
+Recursive chunking was the best overall starting strategy for this exercise because it preserved paragraph structure more effectively while keeping chunk sizes manageable.
+
+Token-based chunking is useful when precise LLM context limits are important. Semantic chunking can be valuable when grouping information by meaning is a priority.
