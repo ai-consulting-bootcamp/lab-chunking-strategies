@@ -6,3 +6,5 @@ __pycache__/
 *.csv
 *.env.rtf
 *.plaintext
+# Lab source files provided by the TA (large audio/PDF files)
+resources/
