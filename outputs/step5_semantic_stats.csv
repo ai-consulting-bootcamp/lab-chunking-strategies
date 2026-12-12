@@ -1,0 +1,5 @@
+method,source,chunks,avg_chars,min_chars,max_chars,mid_sentence_%,min_tokens,avg_tokens,max_tokens
+"semantic, fixed 0.7",podcast,329,49,3,160,0,2,11,32
+"semantic, relative (0.17)",podcast,51,321,6,1285,0,2,68,263
+"semantic, fixed 0.7",pdf,152,49,2,163,50,1,10,31
+"semantic, relative (0.22)",pdf,25,301,5,1949,44,1,58,386

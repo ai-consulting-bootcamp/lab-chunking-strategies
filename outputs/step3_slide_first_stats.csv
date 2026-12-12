@@ -1,0 +1,4 @@
+source,size,overlap,chunks,avg_chars,min_chars,max_chars,mid_sentence_%
+pdf (slide-first),500,0,21,363,66,487,29
+pdf (slide-first),1000,0,11,696,401,973,18
+pdf (slide-first),2000,0,5,1535,1132,1929,20
