@@ -1,0 +1,11 @@
+# Secrets
+.env
+
+# Large audio files (the transcript is committed instead)
+data/*.m4a
+data/*.mp3
+
+# Jupyter / Python clutter
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
